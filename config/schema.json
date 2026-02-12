@@ -1,0 +1,126 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Risk Dictionary Entry",
+  "type": "object",
+  "required": [
+    "risk_id",
+    "risk_name",
+    "risk_category",
+    "trigger_patterns",
+    "early_signals",
+    "root_cause_types",
+    "control_failure_types",
+    "countermeasure_patterns"
+  ],
+  "properties": {
+    "risk_id": {
+      "type": "string",
+      "pattern": "^RISK-[0-9]{4}$"
+    },
+    "risk_name": {
+      "type": "string",
+      "maxLength": 100
+    },
+    "risk_category": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "財務不正",
+          "品質不正",
+          "法令違反",
+          "労務問題",
+          "情報漏洩",
+          "利益相反",
+          "ガバナンス不全",
+          "その他"
+        ]
+      }
+    },
+    "legal_category": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "trigger_patterns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "early_signals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "root_cause_types": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "KPI設計歪み",
+          "経営圧力",
+          "組織文化問題",
+          "心理的安全性欠如",
+          "内部統制不備",
+          "職務分掌不備",
+          "監査独立性欠如",
+          "情報伝達断絶",
+          "属人化",
+          "教育不足"
+        ]
+      }
+    },
+    "control_failure_types": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "第1線機能不全",
+          "第2線監督不備",
+          "第3線監査形骸化"
+        ]
+      }
+    },
+    "countermeasure_patterns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "severity_default": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5
+    },
+    "impact_type": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "法令",
+          "財務",
+          "レピュテーション",
+          "労務",
+          "安全"
+        ]
+      }
+    },
+    "case_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "year": {
+            "type": "integer"
+          },
+          "file_id": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

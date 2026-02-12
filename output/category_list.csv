@@ -1,0 +1,15 @@
+﻿Category,Type,Description
+利益相反,Risk Category,利益相反・関連当事者取引
+ガバナンス不全,Risk Category,内部統制・ガバナンス機能不全
+財務不正,Risk Category,売上・会計に関する不正行為
+労務問題,Risk Category,労働環境・ハラスメント関連
+法令違反,Risk Category,法令・規制違反行為
+その他,Risk Category,その他のリスク
+情報漏洩,Risk Category,情報セキュリティ関連リスク
+品質不正,Risk Category,製品・サービス品質に関する不正
+監査独立性欠如,Root Cause,監査機能の独立性不足
+内部統制不備,Root Cause,内部統制システムの不備
+組織文化問題,Root Cause,組織風土・企業文化の問題
+心理的安全性欠如,Root Cause,心理的安全性の欠如
+経営圧力,Root Cause,業績達成への過度な圧力
+KPI設計歪み,Root Cause,評価指標・目標設定の問題
